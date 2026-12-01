@@ -191,6 +191,9 @@ groups:
     - key: gold_usd
       code: hf_GC
       sym: Gold (USD/oz)
+    - key: silver_usd
+      code: hf_SI
+      sym: Silver (USD/oz)
     - key: usdcny
       code: whUSDCNY
       sym: USD/CNY
