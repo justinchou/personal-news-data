@@ -13,7 +13,7 @@
 
 | 组 | 日历 | code 格式 | 例子 | 开市时频率 | 收盘后 |
 |---|---|---|---|---|---|
-| us_equity | us_equity | `us` + 代码，无交易所后缀 | `usNVDA`、`usTLT` | 10 分钟 | +20 分钟一次 |
+| us_equity | us_equity | `us` + 代码，无交易所后缀 | `usNVDA`、`usTLT` | 10 分钟（2026-12-06 21:00 ET 起覆盖 23×5 夜盘与盘后；北京时间 09:00–10:00 暂停不抓） | +20 分钟一次 |
 | hk_equity | hk_equity | `hk` + 5 位补零 | `hk00700` | 10 分钟 | +20 分钟一次 |
 | cn_equity | cn_equity | `sh` / `sz` + 6 位 | `sh600900`、`sz300308` | 10 分钟 | +15 分钟一次 |
 | futures_fx | cme_globex | 腾讯外盘期货 `hf_XX`、汇率 `whXXXYYY` | `hf_CL`、`hf_OIL`、`hf_GC`、`whUSDCNY` | 15 分钟 | +30 分钟一次 |
@@ -24,6 +24,7 @@
 ## 交易日历（config/market_calendar.yml）
 
 - 每个市场：`tz`、`sessions`（交易所当地时间）、`holidays`、`half_days` / `half_day_sessions`、`early_close`、`valid_through`、`source`（官方页面）。
+- 美股自 2026-12-06 周日 21:00 ET（北京时间 12-07 周一 10:00）起按 `extended_from` + `weekly` 进入 23×5 电子盘（Nasdaq / NYSE Arca 等）：周日 21:00 至周五 20:00 ET，周一至周四 20:00–21:00 ET 暂停。21:00–24:00 ET 的成交属于下一交易日，因此假日前夜不交易、假日当天 21:00 仍可为下一交易日开盘。官方收盘与开盘/收盘集合竞价仍是 09:30–16:00 ET，日度「收盘价」不用夜盘最后一笔。
 - 超过 `valid_through` 时按“工作日即开市”处理，`prices.json` 的 `groups.<组>.calendar_valid` 变为 `false`。
 - **每年要做**：交易所公布下一年安排后补 `holidays` / `half_days` / `early_close` 并改 `valid_through`，同时在注释里写来源链接：
   - 美股：https://www.nyse.com/markets/hours-calendars（目前到 2027-12-31）

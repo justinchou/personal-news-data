@@ -48,23 +48,58 @@ def _d(x) -> date:
     return x if isinstance(x, date) else date.fromisoformat(str(x))
 
 
+def _local_dt(m: dict, stamp: str) -> datetime:
+    return datetime.fromisoformat(stamp).replace(tzinfo=ZoneInfo(m["tz"]))
+
+
+def _clip_start(spans: list[tuple[datetime, datetime]], start: datetime | None) -> list[tuple[datetime, datetime]]:
+    if start is None:
+        return spans
+    out = []
+    for a, b in spans:
+        if b <= start:
+            continue
+        out.append((max(a, start), b))
+    return out
+
+
+def _weekly_sessions(m: dict, d: date, *, by_session_day: bool) -> list[tuple[datetime, datetime]]:
+    """Sun-open / Fri-close book with a daily break, as used by CME Globex and US 23×5.
+
+    When by_session_day is true (US 23×5), 21:00–24:00 ET belongs to the next trading
+    day: a holiday closes the previous evening book and can still open at 21:00 ET
+    for the following session. CME keeps the older 'calendar date is closed' rule.
+    """
+    tz = ZoneInfo(m["tz"])
+    w = m["weekly"]
+    bs, be = _t(w["daily_break"][0]), _t(w["daily_break"][1])
+    wd = d.weekday()
+    hol = {_d(x) for x in m.get("holidays") or []}
+    out: list[tuple[datetime, datetime]] = []
+    if by_session_day:
+        if wd in (0, 1, 2, 3, 4) and d not in hol:
+            out.append((datetime.combine(d, time(0), tz), datetime.combine(d, bs, tz)))
+        if wd in (6, 0, 1, 2, 3):
+            nxt = d + timedelta(days=1)
+            if nxt not in hol and nxt.weekday() <= 4:
+                out.append((datetime.combine(d, be, tz), datetime.combine(d + timedelta(days=1), time(0), tz)))
+        return out
+    if wd in (6, 0, 1, 2, 3):  # evening session starts on Sun–Thu at break end
+        out.append((datetime.combine(d, be, tz), datetime.combine(d + timedelta(days=1), time(0), tz)))
+    if wd in (0, 1, 2, 3, 4):  # Mon–Fri: midnight → break start
+        out.insert(0, (datetime.combine(d, time(0), tz), datetime.combine(d, bs, tz)))
+    return [] if d in hol else out
+
+
 def _sessions(m: dict, d: date) -> list[tuple[datetime, datetime]]:
     """Trading intervals for local date d (empty if closed)."""
     tz = ZoneInfo(m["tz"])
     if m.get("always_open"):
         start = datetime.combine(d, time(0), tz)
         return [(start, start + timedelta(days=1))]
-    if "weekly" in m:  # futures: open Sun 18:00 → Fri 17:00 with a daily break
-        w = m["weekly"]
-        bs, be = _t(w["daily_break"][0]), _t(w["daily_break"][1])
-        wd = d.weekday()
-        out = []
-        if wd in (6, 0, 1, 2, 3):  # evening session starts on Sun–Thu at break end
-            out.append((datetime.combine(d, be, tz), datetime.combine(d + timedelta(days=1), time(0), tz)))
-        if wd in (0, 1, 2, 3, 4):  # Mon–Fri: midnight → break start
-            out.insert(0, (datetime.combine(d, time(0), tz), datetime.combine(d, bs, tz)))
-        hol = {_d(x) for x in m.get("holidays") or []}
-        return [] if d in hol else out
+    start = _local_dt(m, m["extended_from"]) if m.get("extended_from") else None
+    if "weekly" in m and (start is None or d >= start.date()):
+        return _clip_start(_weekly_sessions(m, d, by_session_day=bool(start)), start)
     if d.weekday() >= 5 or d in {_d(x) for x in m.get("holidays") or []}:
         return []
     spans = m["sessions"]
