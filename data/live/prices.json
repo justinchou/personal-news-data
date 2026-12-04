@@ -1,10 +1,10 @@
 {
  "cycle": {
-  "ran_at": "2026-12-04T14:12:01+08:00",
+  "ran_at": "2026-12-04T14:17:00+08:00",
   "role": "collector",
-  "summary": "us_equity=closed hk_equity=fetched/652ms cn_equity=fetched/642ms futures_fx=not_due crypto=not_due"
+  "summary": "us_equity=closed hk_equity=not_due cn_equity=not_due futures_fx=fetched/656ms crypto=fetched/270ms"
  },
- "generated_at": "2026-12-04T14:12:01+08:00",
+ "generated_at": "2026-12-04T14:17:00+08:00",
  "groups": {
   "cn_equity": {
    "calendar_valid": true,
@@ -22,12 +22,12 @@
    "quote_time_origin": "source",
    "source": "tencent",
    "source_lag_s": 4,
-   "status": "fetched"
+   "status": "not_due"
   },
   "crypto": {
    "calendar_valid": true,
-   "duration_ms": 229,
-   "fetched_at": "2026-12-04T14:07:00+08:00",
+   "duration_ms": 270,
+   "fetched_at": "2026-12-04T14:17:00+08:00",
    "health": "ok",
    "http_attempts": 4,
    "http_wait_s": 0.0,
@@ -39,13 +39,13 @@
    "open": true,
    "quote_time_origin": "exchange",
    "source": "coinbase",
-   "source_lag_s": 1,
-   "status": "not_due"
+   "source_lag_s": 2,
+   "status": "fetched"
   },
   "futures_fx": {
    "calendar_valid": false,
-   "duration_ms": 645,
-   "fetched_at": "2026-12-04T14:02:01+08:00",
+   "duration_ms": 656,
+   "fetched_at": "2026-12-04T14:17:00+08:00",
    "health": "ok",
    "http_attempts": 1,
    "http_wait_s": 0.0,
@@ -57,8 +57,8 @@
    "open": true,
    "quote_time_origin": "source",
    "source": "tencent",
-   "source_lag_s": 416,
-   "status": "not_due"
+   "source_lag_s": 1315,
+   "status": "fetched"
   },
   "hk_equity": {
    "calendar_valid": true,
@@ -76,7 +76,7 @@
    "quote_time_origin": "source",
    "source": "tencent",
    "source_lag_s": 908,
-   "status": "fetched"
+   "status": "not_due"
   },
   "us_equity": {
    "calendar_valid": true,
@@ -365,7 +365,7 @@
   },
   "brent": {
    "change_pct": -0.635,
-   "fetched_at": "2026-12-04T14:02:01+08:00",
+   "fetched_at": "2026-12-04T14:17:00+08:00",
    "group": "futures_fx",
    "market": "cme_globex",
    "prev_close": 92.94,
@@ -376,13 +376,13 @@
   },
   "btc": {
    "change_basis": "24h",
-   "change_pct": -9.258,
-   "fetched_at": "2026-12-04T14:07:00+08:00",
+   "change_pct": -8.866,
+   "fetched_at": "2026-12-04T14:17:00+08:00",
    "group": "crypto",
    "market": "crypto",
    "prev_close": 56886.35,
-   "price": 51619.95,
-   "quote_time": "2026-12-04T14:06:59+08:00",
+   "price": 51842.85,
+   "quote_time": "2026-12-04T14:16:59+08:00",
    "source": "coinbase",
    "sym": "Bitcoin"
   },
@@ -421,13 +421,13 @@
   },
   "eth": {
    "change_basis": "24h",
-   "change_pct": -2.627,
-   "fetched_at": "2026-12-04T14:07:00+08:00",
+   "change_pct": -2.325,
+   "fetched_at": "2026-12-04T14:17:00+08:00",
    "group": "crypto",
    "market": "crypto",
    "prev_close": 1592.9,
-   "price": 1551.06,
-   "quote_time": "2026-12-04T14:07:00+08:00",
+   "price": 1555.87,
+   "quote_time": "2026-12-04T14:16:58+08:00",
    "source": "coinbase",
    "sym": "Ethereum"
   },
@@ -444,7 +444,7 @@
   },
   "gold_usd": {
    "change_pct": -2.688,
-   "fetched_at": "2026-12-04T14:02:01+08:00",
+   "fetched_at": "2026-12-04T14:17:00+08:00",
    "group": "futures_fx",
    "market": "cme_globex",
    "prev_close": 3770.9,
@@ -620,7 +620,7 @@
   },
   "silver_usd": {
    "change_pct": -6.166,
-   "fetched_at": "2026-12-04T14:02:01+08:00",
+   "fetched_at": "2026-12-04T14:17:00+08:00",
    "group": "futures_fx",
    "market": "cme_globex",
    "prev_close": 46.38,
@@ -685,13 +685,13 @@
    "sym": "TSM"
   },
   "usdcny": {
-   "change_pct": 0.119,
-   "fetched_at": "2026-12-04T14:02:01+08:00",
+   "change_pct": 0.108,
+   "fetched_at": "2026-12-04T14:17:00+08:00",
    "group": "futures_fx",
    "market": "cme_globex",
    "prev_close": 6.6601,
-   "price": 6.668,
-   "quote_time": "2026-12-04T14:01:11+08:00",
+   "price": 6.6673,
+   "quote_time": "2026-12-04T14:16:18+08:00",
    "source": "tencent",
    "sym": "USD/CNY"
   },
@@ -730,7 +730,7 @@
   },
   "wti": {
    "change_pct": -0.557,
-   "fetched_at": "2026-12-04T14:02:01+08:00",
+   "fetched_at": "2026-12-04T14:17:00+08:00",
    "group": "futures_fx",
    "market": "cme_globex",
    "prev_close": 84.36,
