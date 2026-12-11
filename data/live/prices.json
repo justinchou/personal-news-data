@@ -1,10 +1,10 @@
 {
  "cycle": {
-  "ran_at": "2026-12-11T08:42:01+08:00",
+  "ran_at": "2026-12-11T08:47:01+08:00",
   "role": "collector",
-  "summary": "us_equity=unchanged/1279ms hk_equity=closed cn_equity=closed futures_fx=not_due crypto=not_due"
+  "summary": "us_equity=not_due hk_equity=closed cn_equity=closed futures_fx=fetched/1072ms crypto=fetched/95ms"
  },
- "generated_at": "2026-12-11T08:42:01+08:00",
+ "generated_at": "2026-12-11T08:47:01+08:00",
  "groups": {
   "cn_equity": {
    "calendar_valid": true,
@@ -26,8 +26,8 @@
   },
   "crypto": {
    "calendar_valid": true,
-   "duration_ms": 261,
-   "fetched_at": "2026-12-11T08:37:01+08:00",
+   "duration_ms": 95,
+   "fetched_at": "2026-12-11T08:47:01+08:00",
    "health": "ok",
    "http_attempts": 4,
    "http_wait_s": 0.0,
@@ -40,12 +40,12 @@
    "quote_time_origin": "exchange",
    "source": "coinbase",
    "source_lag_s": 2,
-   "status": "not_due"
+   "status": "fetched"
   },
   "futures_fx": {
    "calendar_valid": false,
-   "duration_ms": 651,
-   "fetched_at": "2026-12-11T08:32:01+08:00",
+   "duration_ms": 1072,
+   "fetched_at": "2026-12-11T08:47:01+08:00",
    "health": "ok",
    "http_attempts": 1,
    "http_wait_s": 0.0,
@@ -57,8 +57,8 @@
    "open": true,
    "quote_time_origin": "source",
    "source": "tencent",
-   "source_lag_s": 19930,
-   "status": "not_due"
+   "source_lag_s": 20830,
+   "status": "fetched"
   },
   "hk_equity": {
    "calendar_valid": true,
@@ -94,7 +94,7 @@
    "quote_time_origin": "source",
    "source": "tencent",
    "source_lag_s": 13320,
-   "status": "unchanged"
+   "status": "not_due"
   }
  },
  "note": "Public quotes for personal-news-site; not investment advice. Times are Asia/Shanghai (+08:00).",
@@ -365,7 +365,7 @@
   },
   "brent": {
    "change_pct": -0.223,
-   "fetched_at": "2026-12-11T08:32:01+08:00",
+   "fetched_at": "2026-12-11T08:47:01+08:00",
    "group": "futures_fx",
    "market": "cme_globex",
    "prev_close": 89.7,
@@ -376,13 +376,13 @@
   },
   "btc": {
    "change_basis": "24h",
-   "change_pct": -5.653,
-   "fetched_at": "2026-12-11T08:37:01+08:00",
+   "change_pct": -5.338,
+   "fetched_at": "2026-12-11T08:47:01+08:00",
    "group": "crypto",
    "market": "crypto",
    "prev_close": 49723.96,
-   "price": 46913.07,
-   "quote_time": "2026-12-11T08:37:00+08:00",
+   "price": 47069.53,
+   "quote_time": "2026-12-11T08:47:00+08:00",
    "source": "coinbase",
    "sym": "Bitcoin"
   },
@@ -421,13 +421,13 @@
   },
   "eth": {
    "change_basis": "24h",
-   "change_pct": -2.997,
-   "fetched_at": "2026-12-11T08:37:01+08:00",
+   "change_pct": -2.729,
+   "fetched_at": "2026-12-11T08:47:01+08:00",
    "group": "crypto",
    "market": "crypto",
    "prev_close": 1496.01,
-   "price": 1451.17,
-   "quote_time": "2026-12-11T08:36:59+08:00",
+   "price": 1455.18,
+   "quote_time": "2026-12-11T08:46:59+08:00",
    "source": "coinbase",
    "sym": "Ethereum"
   },
@@ -443,13 +443,13 @@
    "sym": "GEV"
   },
   "gold_usd": {
-   "change_pct": -1.802,
-   "fetched_at": "2026-12-11T08:32:01+08:00",
+   "change_pct": -1.692,
+   "fetched_at": "2026-12-11T08:47:01+08:00",
    "group": "futures_fx",
    "market": "cme_globex",
    "prev_close": 3745.8,
-   "price": 3678.31,
-   "quote_time": "2026-12-11T08:31:06+08:00",
+   "price": 3682.43,
+   "quote_time": "2026-12-11T08:46:01+08:00",
    "source": "tencent",
    "sym": "Gold (USD/oz)"
   },
@@ -619,13 +619,13 @@
    "sym": "RIOT"
   },
   "silver_usd": {
-   "change_pct": -3.407,
-   "fetched_at": "2026-12-11T08:32:01+08:00",
+   "change_pct": -3.204,
+   "fetched_at": "2026-12-11T08:47:01+08:00",
    "group": "futures_fx",
    "market": "cme_globex",
    "prev_close": 44.32,
-   "price": 42.81,
-   "quote_time": "2026-12-11T08:31:02+08:00",
+   "price": 42.9,
+   "quote_time": "2026-12-11T08:45:54+08:00",
    "source": "tencent",
    "sym": "Silver (USD/oz)"
   },
@@ -686,7 +686,7 @@
   },
   "usdcny": {
    "change_pct": 0.046,
-   "fetched_at": "2026-12-11T08:32:01+08:00",
+   "fetched_at": "2026-12-11T08:47:01+08:00",
    "group": "futures_fx",
    "market": "cme_globex",
    "prev_close": 6.6739,
@@ -729,13 +729,13 @@
    "sym": "WDC"
   },
   "wti": {
-   "change_pct": -1.221,
-   "fetched_at": "2026-12-11T08:32:01+08:00",
+   "change_pct": -1.233,
+   "fetched_at": "2026-12-11T08:47:01+08:00",
    "group": "futures_fx",
    "market": "cme_globex",
    "prev_close": 81.91,
-   "price": 80.91,
-   "quote_time": "2026-12-11T08:31:04+08:00",
+   "price": 80.9,
+   "quote_time": "2026-12-11T08:46:00+08:00",
    "source": "tencent",
    "sym": "WTI Crude Oil"
   }
