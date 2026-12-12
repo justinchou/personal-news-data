@@ -1,8 +1,8 @@
 {
  "cycle": {
-  "ran_at": "2026-12-12T08:57:01+08:00",
+  "ran_at": "2026-12-12T09:02:01+08:00",
   "role": "collector",
-  "summary": "us_equity=not_due hk_equity=closed cn_equity=closed futures_fx=closed crypto=fetched/183ms"
+  "summary": "us_equity=closed hk_equity=closed cn_equity=closed futures_fx=closed crypto=not_due"
  },
  "generated_at": "2026-12-12T08:57:01+08:00",
  "groups": {
@@ -40,7 +40,7 @@
    "quote_time_origin": "exchange",
    "source": "coinbase",
    "source_lag_s": 2,
-   "status": "fetched"
+   "status": "not_due"
   },
   "futures_fx": {
    "calendar_valid": false,
@@ -82,19 +82,19 @@
    "calendar_valid": true,
    "duration_ms": 1169,
    "fetched_at": "2026-12-12T08:52:01+08:00",
-   "health": "ok",
+   "health": "closed",
    "http_attempts": 1,
    "http_wait_s": 0.0,
    "market": "us_equity",
    "missing": [],
    "name": "美股（Nasdaq / NYSE Arca 电子盘；官方收盘仍为 16:00 ET）",
-   "next_close_bj": "2026-12-12 09:00",
-   "next_open_bj": null,
-   "open": true,
+   "next_close_bj": null,
+   "next_open_bj": "2026-12-14 10:00",
+   "open": false,
    "quote_time_origin": "source",
    "source": "tencent",
    "source_lag_s": 13919,
-   "status": "not_due"
+   "status": "closed"
   }
  },
  "note": "Public quotes for personal-news-site; not investment advice. Times are Asia/Shanghai (+08:00).",

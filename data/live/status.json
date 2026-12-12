@@ -35,7 +35,7 @@
    "quote_time_origin": "exchange",
    "source": "coinbase",
    "source_lag_s": 2,
-   "status": "fetched"
+   "status": "not_due"
   },
   "futures_fx": {
    "duration_ms": 647,
@@ -78,22 +78,22 @@
    "error": null,
    "error_at": null,
    "fetched_at": "2026-12-12T08:52:01+08:00",
-   "health": "ok",
+   "health": "closed",
    "http_attempts": 1,
    "http_wait_s": 0.0,
    "market": "us_equity",
    "missing": [],
    "next_eligible_at": null,
-   "open": true,
+   "open": false,
    "origin_error": null,
    "quote_time_origin": "source",
    "source": "tencent",
    "source_lag_s": 13919,
-   "status": "not_due"
+   "status": "closed"
   }
  },
  "note": "generated_at is the last cycle that observed any group. health and fetched_at are per group. An unchanged price with a new fetched_at is a successful observation. closed is not a failure.",
- "ran_at": "2026-12-12T08:57:01+08:00",
+ "ran_at": "2026-12-12T09:02:01+08:00",
  "role": "collector",
- "summary": "us_equity=not_due hk_equity=closed cn_equity=closed futures_fx=closed crypto=fetched/183ms"
+ "summary": "us_equity=closed hk_equity=closed cn_equity=closed futures_fx=closed crypto=not_due"
 }
