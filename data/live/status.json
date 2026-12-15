@@ -1,23 +1,23 @@
 {
- "generated_at": "2026-12-15T12:57:01+08:00",
+ "generated_at": "2026-12-15T13:02:00+08:00",
  "groups": {
   "cn_equity": {
-   "duration_ms": 945,
+   "duration_ms": 602,
    "error": null,
    "error_at": null,
-   "fetched_at": "2026-12-15T11:47:01+08:00",
-   "health": "closed",
+   "fetched_at": "2026-12-15T13:02:00+08:00",
+   "health": "ok",
    "http_attempts": 1,
    "http_wait_s": 0.0,
    "market": "cn_equity",
    "missing": [],
    "next_eligible_at": null,
-   "open": false,
+   "open": true,
    "origin_error": null,
    "quote_time_origin": "source",
    "source": "tencent",
-   "source_lag_s": 52,
-   "status": "closed"
+   "source_lag_s": 3,
+   "status": "fetched"
   },
   "crypto": {
    "duration_ms": 188,
@@ -35,13 +35,13 @@
    "quote_time_origin": "exchange",
    "source": "coinbase",
    "source_lag_s": 9,
-   "status": "fetched"
+   "status": "not_due"
   },
   "futures_fx": {
-   "duration_ms": 807,
+   "duration_ms": 598,
    "error": null,
    "error_at": null,
-   "fetched_at": "2026-12-15T12:47:00+08:00",
+   "fetched_at": "2026-12-15T13:02:00+08:00",
    "health": "ok",
    "http_attempts": 1,
    "http_wait_s": 0.0,
@@ -52,14 +52,14 @@
    "origin_error": null,
    "quote_time_origin": "source",
    "source": "tencent",
-   "source_lag_s": 112,
-   "status": "not_due"
+   "source_lag_s": 55,
+   "status": "fetched"
   },
   "hk_equity": {
-   "duration_ms": 601,
+   "duration_ms": 602,
    "error": null,
    "error_at": null,
-   "fetched_at": "2026-12-15T12:52:00+08:00",
+   "fetched_at": "2026-12-15T13:02:00+08:00",
    "health": "ok",
    "http_attempts": 1,
    "http_wait_s": 0.0,
@@ -70,14 +70,14 @@
    "origin_error": null,
    "quote_time_origin": "source",
    "source": "tencent",
-   "source_lag_s": 3121,
-   "status": "not_due"
+   "source_lag_s": 3721,
+   "status": "unchanged"
   },
   "us_equity": {
-   "duration_ms": 802,
+   "duration_ms": 912,
    "error": null,
    "error_at": null,
-   "fetched_at": "2026-12-15T12:52:00+08:00",
+   "fetched_at": "2026-12-15T13:02:00+08:00",
    "health": "ok",
    "http_attempts": 1,
    "http_wait_s": 0.0,
@@ -88,12 +88,12 @@
    "origin_error": null,
    "quote_time_origin": "source",
    "source": "tencent",
-   "source_lag_s": 28319,
-   "status": "not_due"
+   "source_lag_s": 28919,
+   "status": "unchanged"
   }
  },
  "note": "generated_at is the last cycle that observed any group. health and fetched_at are per group. An unchanged price with a new fetched_at is a successful observation. closed is not a failure.",
- "ran_at": "2026-12-15T12:57:01+08:00",
+ "ran_at": "2026-12-15T13:02:00+08:00",
  "role": "collector",
- "summary": "us_equity=not_due hk_equity=not_due cn_equity=closed futures_fx=not_due crypto=fetched/188ms"
+ "summary": "us_equity=unchanged/912ms hk_equity=unchanged/602ms cn_equity=fetched/602ms futures_fx=fetched/598ms crypto=not_due"
 }
