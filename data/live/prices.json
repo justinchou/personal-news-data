@@ -1,8 +1,8 @@
 {
  "cycle": {
-  "ran_at": "2026-12-20T00:52:01+08:00",
+  "ran_at": "2026-12-20T00:57:01+08:00",
   "role": "collector",
-  "summary": "us_equity=closed hk_equity=closed cn_equity=closed futures_fx=closed crypto=failed/10244ms"
+  "summary": "us_equity=closed hk_equity=closed cn_equity=closed futures_fx=closed crypto=failed/10303ms"
  },
  "generated_at": "2026-12-20T00:17:01+08:00",
  "groups": {
@@ -26,9 +26,9 @@
   },
   "crypto": {
    "calendar_valid": true,
-   "duration_ms": 10244,
+   "duration_ms": 10303,
    "error": "HTTPError: HTTP 503",
-   "error_at": "2026-12-20T00:52:01+08:00",
+   "error_at": "2026-12-20T00:57:01+08:00",
    "fetched_at": "2026-12-20T00:17:01+08:00",
    "health": "failed",
    "http_attempts": 3,
