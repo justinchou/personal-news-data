@@ -20,22 +20,22 @@
    "status": "closed"
   },
   "crypto": {
-   "duration_ms": 157,
-   "error": null,
-   "error_at": null,
+   "duration_ms": 10290,
+   "error": "HTTPError: HTTP 503",
+   "error_at": "2026-12-20T00:27:00+08:00",
    "fetched_at": "2026-12-20T00:17:01+08:00",
-   "health": "ok",
-   "http_attempts": 4,
-   "http_wait_s": 0.0,
+   "health": "failed",
+   "http_attempts": 3,
+   "http_wait_s": 10.0,
    "market": "crypto",
    "missing": [],
    "next_eligible_at": null,
    "open": true,
    "origin_error": null,
-   "quote_time_origin": "exchange",
+   "quote_time_origin": null,
    "source": "coinbase",
    "source_lag_s": 730,
-   "status": "unchanged"
+   "status": "failed"
   },
   "futures_fx": {
    "duration_ms": 1081,
@@ -93,7 +93,7 @@
   }
  },
  "note": "generated_at is the last cycle that observed any group. health and fetched_at are per group. An unchanged price with a new fetched_at is a successful observation. closed is not a failure.",
- "ran_at": "2026-12-20T00:17:01+08:00",
+ "ran_at": "2026-12-20T00:27:00+08:00",
  "role": "collector",
- "summary": "us_equity=closed hk_equity=closed cn_equity=closed futures_fx=closed crypto=unchanged/157ms"
+ "summary": "us_equity=closed hk_equity=closed cn_equity=closed futures_fx=closed crypto=failed/10290ms"
 }

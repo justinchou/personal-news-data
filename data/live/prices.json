@@ -1,8 +1,8 @@
 {
  "cycle": {
-  "ran_at": "2026-12-20T00:17:01+08:00",
+  "ran_at": "2026-12-20T00:27:00+08:00",
   "role": "collector",
-  "summary": "us_equity=closed hk_equity=closed cn_equity=closed futures_fx=closed crypto=unchanged/157ms"
+  "summary": "us_equity=closed hk_equity=closed cn_equity=closed futures_fx=closed crypto=failed/10290ms"
  },
  "generated_at": "2026-12-20T00:17:01+08:00",
  "groups": {
@@ -26,21 +26,22 @@
   },
   "crypto": {
    "calendar_valid": true,
-   "duration_ms": 157,
+   "duration_ms": 10290,
+   "error": "HTTPError: HTTP 503",
+   "error_at": "2026-12-20T00:27:00+08:00",
    "fetched_at": "2026-12-20T00:17:01+08:00",
-   "health": "ok",
-   "http_attempts": 4,
-   "http_wait_s": 0.0,
+   "health": "failed",
+   "http_attempts": 3,
+   "http_wait_s": 10.0,
    "market": "crypto",
    "missing": [],
    "name": "加密货币（24/7）",
    "next_close_bj": null,
    "next_open_bj": null,
    "open": true,
-   "quote_time_origin": "exchange",
    "source": "coinbase",
    "source_lag_s": 730,
-   "status": "unchanged"
+   "status": "failed"
   },
   "futures_fx": {
    "calendar_valid": false,
