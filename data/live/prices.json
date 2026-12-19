@@ -1,10 +1,10 @@
 {
  "cycle": {
-  "ran_at": "2026-12-20T01:22:00+08:00",
+  "ran_at": "2026-12-20T01:27:00+08:00",
   "role": "collector",
-  "summary": "us_equity=closed hk_equity=closed cn_equity=closed futures_fx=closed crypto=failed/10306ms"
+  "summary": "us_equity=closed hk_equity=closed cn_equity=closed futures_fx=closed crypto=unchanged/162ms"
  },
- "generated_at": "2026-12-20T00:17:01+08:00",
+ "generated_at": "2026-12-20T01:27:00+08:00",
  "groups": {
   "cn_equity": {
    "calendar_valid": true,
@@ -26,22 +26,21 @@
   },
   "crypto": {
    "calendar_valid": true,
-   "duration_ms": 10306,
-   "error": "HTTPError: HTTP 503",
-   "error_at": "2026-12-20T01:22:00+08:00",
-   "fetched_at": "2026-12-20T00:17:01+08:00",
-   "health": "failed",
-   "http_attempts": 3,
-   "http_wait_s": 10.0,
+   "duration_ms": 162,
+   "fetched_at": "2026-12-20T01:27:00+08:00",
+   "health": "ok",
+   "http_attempts": 4,
+   "http_wait_s": 0.0,
    "market": "crypto",
    "missing": [],
    "name": "加密货币（24/7）",
    "next_close_bj": null,
    "next_open_bj": null,
    "open": true,
+   "quote_time_origin": "exchange",
    "source": "coinbase",
-   "source_lag_s": 730,
-   "status": "failed"
+   "source_lag_s": 4929,
+   "status": "unchanged"
   },
   "futures_fx": {
    "calendar_valid": false,
@@ -377,11 +376,11 @@
   },
   "btc": {
    "change_basis": "24h",
-   "change_pct": 3.811,
-   "fetched_at": "2026-12-20T00:17:01+08:00",
+   "change_pct": 3.384,
+   "fetched_at": "2026-12-20T01:27:00+08:00",
    "group": "crypto",
    "market": "crypto",
-   "prev_close": 45428.81,
+   "prev_close": 45616.44,
    "price": 47159.99,
    "quote_time": "2026-12-20T00:04:51+08:00",
    "source": "coinbase",
@@ -422,11 +421,11 @@
   },
   "eth": {
    "change_basis": "24h",
-   "change_pct": 4.198,
-   "fetched_at": "2026-12-20T00:17:01+08:00",
+   "change_pct": 4.428,
+   "fetched_at": "2026-12-20T01:27:00+08:00",
    "group": "crypto",
    "market": "crypto",
-   "prev_close": 1498.25,
+   "prev_close": 1494.94,
    "price": 1561.14,
    "quote_time": "2026-12-20T00:04:51+08:00",
    "source": "coinbase",
