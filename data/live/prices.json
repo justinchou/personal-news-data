@@ -1,15 +1,15 @@
 {
  "cycle": {
-  "ran_at": "2026-12-22T14:07:00+08:00",
+  "ran_at": "2026-12-22T14:12:00+08:00",
   "role": "collector",
-  "summary": "us_equity=not_due hk_equity=not_due cn_equity=not_due futures_fx=not_due crypto=fetched/360ms"
+  "summary": "us_equity=unchanged/711ms hk_equity=fetched/653ms cn_equity=fetched/633ms futures_fx=not_due crypto=not_due"
  },
- "generated_at": "2026-12-22T14:07:00+08:00",
+ "generated_at": "2026-12-22T14:12:00+08:00",
  "groups": {
   "cn_equity": {
    "calendar_valid": true,
-   "duration_ms": 662,
-   "fetched_at": "2026-12-22T14:02:00+08:00",
+   "duration_ms": 633,
+   "fetched_at": "2026-12-22T14:12:00+08:00",
    "health": "ok",
    "http_attempts": 1,
    "http_wait_s": 0.0,
@@ -21,8 +21,8 @@
    "open": true,
    "quote_time_origin": "source",
    "source": "tencent",
-   "source_lag_s": 1,
-   "status": "not_due"
+   "source_lag_s": 3,
+   "status": "fetched"
   },
   "crypto": {
    "calendar_valid": true,
@@ -40,7 +40,7 @@
    "quote_time_origin": "exchange",
    "source": "coinbase",
    "source_lag_s": 1,
-   "status": "fetched"
+   "status": "not_due"
   },
   "futures_fx": {
    "calendar_valid": false,
@@ -62,8 +62,8 @@
   },
   "hk_equity": {
    "calendar_valid": true,
-   "duration_ms": 625,
-   "fetched_at": "2026-12-22T14:02:00+08:00",
+   "duration_ms": 653,
+   "fetched_at": "2026-12-22T14:12:00+08:00",
    "health": "ok",
    "http_attempts": 1,
    "http_wait_s": 0.0,
@@ -75,13 +75,13 @@
    "open": true,
    "quote_time_origin": "source",
    "source": "tencent",
-   "source_lag_s": 925,
-   "status": "not_due"
+   "source_lag_s": 911,
+   "status": "fetched"
   },
   "us_equity": {
    "calendar_valid": true,
-   "duration_ms": 710,
-   "fetched_at": "2026-12-22T14:02:00+08:00",
+   "duration_ms": 711,
+   "fetched_at": "2026-12-22T14:12:00+08:00",
    "health": "ok",
    "http_attempts": 1,
    "http_wait_s": 0.0,
@@ -93,191 +93,191 @@
    "open": true,
    "quote_time_origin": "source",
    "source": "tencent",
-   "source_lag_s": 32519,
-   "status": "not_due"
+   "source_lag_s": 33119,
+   "status": "unchanged"
   }
  },
  "note": "Public quotes for personal-news-site; not investment advice. Times are Asia/Shanghai (+08:00).",
  "quotes": {
   "000977": {
-   "change_pct": -3.485,
-   "fetched_at": "2026-12-22T14:02:00+08:00",
+   "change_pct": -3.527,
+   "fetched_at": "2026-12-22T14:12:00+08:00",
    "group": "cn_equity",
    "market": "cn_equity",
    "prev_close": 47.35,
-   "price": 45.7,
-   "quote_time": "2026-12-22T14:02:00+08:00",
+   "price": 45.68,
+   "quote_time": "2026-12-22T14:12:00+08:00",
    "source": "tencent",
    "sym": "000977"
   },
   "002371": {
-   "change_pct": -3.479,
-   "fetched_at": "2026-12-22T14:02:00+08:00",
+   "change_pct": -3.971,
+   "fetched_at": "2026-12-22T14:12:00+08:00",
    "group": "cn_equity",
    "market": "cn_equity",
    "prev_close": 553.06,
-   "price": 533.82,
-   "quote_time": "2026-12-22T14:02:00+08:00",
+   "price": 531.1,
+   "quote_time": "2026-12-22T14:11:57+08:00",
    "source": "tencent",
    "sym": "002371"
   },
   "0700-hk": {
-   "change_pct": -0.63,
-   "fetched_at": "2026-12-22T14:02:00+08:00",
+   "change_pct": -0.687,
+   "fetched_at": "2026-12-22T14:12:00+08:00",
    "group": "hk_equity",
    "market": "hk_equity",
    "prev_close": 349.4,
-   "price": 347.2,
-   "quote_time": "2026-12-22T13:46:51+08:00",
+   "price": 347.0,
+   "quote_time": "2026-12-22T13:56:49+08:00",
    "source": "tencent",
    "sym": "0700.HK"
   },
   "0981-hk": {
-   "change_pct": -4.636,
-   "fetched_at": "2026-12-22T14:02:00+08:00",
+   "change_pct": -5.043,
+   "fetched_at": "2026-12-22T14:12:00+08:00",
    "group": "hk_equity",
    "market": "hk_equity",
    "prev_close": 49.18,
-   "price": 46.9,
-   "quote_time": "2026-12-22T13:46:54+08:00",
+   "price": 46.7,
+   "quote_time": "2026-12-22T13:56:59+08:00",
    "source": "tencent",
    "sym": "0981.HK"
   },
   "1024-hk": {
-   "change_pct": -2.504,
-   "fetched_at": "2026-12-22T14:02:00+08:00",
+   "change_pct": -2.838,
+   "fetched_at": "2026-12-22T14:12:00+08:00",
    "group": "hk_equity",
    "market": "hk_equity",
    "prev_close": 23.96,
-   "price": 23.36,
-   "quote_time": "2026-12-22T13:46:52+08:00",
+   "price": 23.28,
+   "quote_time": "2026-12-22T13:56:49+08:00",
    "source": "tencent",
    "sym": "1024.HK"
   },
   "1347-hk": {
-   "change_pct": -5.655,
-   "fetched_at": "2026-12-22T14:02:00+08:00",
+   "change_pct": -6.138,
+   "fetched_at": "2026-12-22T14:12:00+08:00",
    "group": "hk_equity",
    "market": "hk_equity",
    "prev_close": 72.5,
-   "price": 68.4,
-   "quote_time": "2026-12-22T13:46:35+08:00",
+   "price": 68.05,
+   "quote_time": "2026-12-22T13:56:55+08:00",
    "source": "tencent",
    "sym": "1347.HK"
   },
   "1810-hk": {
-   "change_pct": -0.486,
-   "fetched_at": "2026-12-22T14:02:00+08:00",
+   "change_pct": -0.648,
+   "fetched_at": "2026-12-22T14:12:00+08:00",
    "group": "hk_equity",
    "market": "hk_equity",
    "prev_close": 24.7,
-   "price": 24.58,
-   "quote_time": "2026-12-22T13:46:48+08:00",
+   "price": 24.54,
+   "quote_time": "2026-12-22T13:56:59+08:00",
    "source": "tencent",
    "sym": "1810.HK"
   },
   "300308": {
-   "change_pct": -8.052,
-   "fetched_at": "2026-12-22T14:02:00+08:00",
+   "change_pct": -8.566,
+   "fetched_at": "2026-12-22T14:12:00+08:00",
    "group": "cn_equity",
    "market": "cn_equity",
    "prev_close": 445.58,
-   "price": 409.7,
-   "quote_time": "2026-12-22T14:02:00+08:00",
+   "price": 407.41,
+   "quote_time": "2026-12-22T14:11:57+08:00",
    "source": "tencent",
    "sym": "300308"
   },
   "300502": {
-   "change_pct": -8.409,
-   "fetched_at": "2026-12-22T14:02:00+08:00",
+   "change_pct": -9.018,
+   "fetched_at": "2026-12-22T14:12:00+08:00",
    "group": "cn_equity",
    "market": "cn_equity",
    "prev_close": 195.5,
-   "price": 179.06,
-   "quote_time": "2026-12-22T14:02:00+08:00",
+   "price": 177.87,
+   "quote_time": "2026-12-22T14:11:57+08:00",
    "source": "tencent",
    "sym": "300502"
   },
   "600900": {
-   "change_pct": 0.599,
-   "fetched_at": "2026-12-22T14:02:00+08:00",
+   "change_pct": 0.931,
+   "fetched_at": "2026-12-22T14:12:00+08:00",
    "group": "cn_equity",
    "market": "cn_equity",
    "prev_close": 30.07,
-   "price": 30.25,
-   "quote_time": "2026-12-22T14:02:01+08:00",
+   "price": 30.35,
+   "quote_time": "2026-12-22T14:11:58+08:00",
    "source": "tencent",
    "sym": "600900"
   },
   "601138": {
-   "change_pct": -3.462,
-   "fetched_at": "2026-12-22T14:02:00+08:00",
+   "change_pct": -3.668,
+   "fetched_at": "2026-12-22T14:12:00+08:00",
    "group": "cn_equity",
    "market": "cn_equity",
    "prev_close": 38.99,
-   "price": 37.64,
-   "quote_time": "2026-12-22T14:02:01+08:00",
+   "price": 37.56,
+   "quote_time": "2026-12-22T14:11:58+08:00",
    "source": "tencent",
    "sym": "601138"
   },
   "603986": {
-   "change_pct": -4.802,
-   "fetched_at": "2026-12-22T14:02:00+08:00",
+   "change_pct": -4.935,
+   "fetched_at": "2026-12-22T14:12:00+08:00",
    "group": "cn_equity",
    "market": "cn_equity",
    "prev_close": 225.73,
-   "price": 214.89,
-   "quote_time": "2026-12-22T14:02:01+08:00",
+   "price": 214.59,
+   "quote_time": "2026-12-22T14:11:58+08:00",
    "source": "tencent",
    "sym": "603986"
   },
   "688041": {
-   "change_pct": -3.203,
-   "fetched_at": "2026-12-22T14:02:00+08:00",
+   "change_pct": -3.208,
+   "fetched_at": "2026-12-22T14:12:00+08:00",
    "group": "cn_equity",
    "market": "cn_equity",
    "prev_close": 189.22,
-   "price": 183.16,
-   "quote_time": "2026-12-22T14:01:59+08:00",
+   "price": 183.15,
+   "quote_time": "2026-12-22T14:11:59+08:00",
    "source": "tencent",
    "sym": "688041"
   },
   "688256": {
-   "change_pct": -0.901,
-   "fetched_at": "2026-12-22T14:02:00+08:00",
+   "change_pct": -0.915,
+   "fetched_at": "2026-12-22T14:12:00+08:00",
    "group": "cn_equity",
    "market": "cn_equity",
    "prev_close": 916.45,
-   "price": 908.19,
-   "quote_time": "2026-12-22T14:02:00+08:00",
+   "price": 908.06,
+   "quote_time": "2026-12-22T14:11:57+08:00",
    "source": "tencent",
    "sym": "688256"
   },
   "9888-hk": {
-   "change_pct": -1.036,
-   "fetched_at": "2026-12-22T14:02:00+08:00",
+   "change_pct": -0.956,
+   "fetched_at": "2026-12-22T14:12:00+08:00",
    "group": "hk_equity",
    "market": "hk_equity",
    "prev_close": 62.75,
-   "price": 62.1,
-   "quote_time": "2026-12-22T13:46:52+08:00",
+   "price": 62.15,
+   "quote_time": "2026-12-22T13:56:54+08:00",
    "source": "tencent",
    "sym": "9888.HK"
   },
   "9988-hk": {
-   "change_pct": -2.072,
-   "fetched_at": "2026-12-22T14:02:00+08:00",
+   "change_pct": -2.191,
+   "fetched_at": "2026-12-22T14:12:00+08:00",
    "group": "hk_equity",
    "market": "hk_equity",
    "prev_close": 84.45,
-   "price": 82.7,
-   "quote_time": "2026-12-22T13:46:51+08:00",
+   "price": 82.6,
+   "quote_time": "2026-12-22T13:56:54+08:00",
    "source": "tencent",
    "sym": "9988.HK"
   },
   "aapl": {
    "change_pct": 1.258,
-   "fetched_at": "2026-12-22T14:02:00+08:00",
+   "fetched_at": "2026-12-22T14:12:00+08:00",
    "group": "us_equity",
    "market": "us_equity",
    "prev_close": 337.76,
@@ -288,7 +288,7 @@
   },
   "amat": {
    "change_pct": -3.202,
-   "fetched_at": "2026-12-22T14:02:00+08:00",
+   "fetched_at": "2026-12-22T14:12:00+08:00",
    "group": "us_equity",
    "market": "us_equity",
    "prev_close": 328.26,
@@ -299,7 +299,7 @@
   },
   "amd": {
    "change_pct": -1.54,
-   "fetched_at": "2026-12-22T14:02:00+08:00",
+   "fetched_at": "2026-12-22T14:12:00+08:00",
    "group": "us_equity",
    "market": "us_equity",
    "prev_close": 512.84,
@@ -310,7 +310,7 @@
   },
   "amzn": {
    "change_pct": 1.982,
-   "fetched_at": "2026-12-22T14:02:00+08:00",
+   "fetched_at": "2026-12-22T14:12:00+08:00",
    "group": "us_equity",
    "market": "us_equity",
    "prev_close": 264.38,
@@ -321,7 +321,7 @@
   },
   "anet": {
    "change_pct": 1.976,
-   "fetched_at": "2026-12-22T14:02:00+08:00",
+   "fetched_at": "2026-12-22T14:12:00+08:00",
    "group": "us_equity",
    "market": "us_equity",
    "prev_close": 226.2,
@@ -332,7 +332,7 @@
   },
   "arm": {
    "change_pct": 0.999,
-   "fetched_at": "2026-12-22T14:02:00+08:00",
+   "fetched_at": "2026-12-22T14:12:00+08:00",
    "group": "us_equity",
    "market": "us_equity",
    "prev_close": 195.25,
@@ -343,7 +343,7 @@
   },
   "asml": {
    "change_pct": -1.804,
-   "fetched_at": "2026-12-22T14:02:00+08:00",
+   "fetched_at": "2026-12-22T14:12:00+08:00",
    "group": "us_equity",
    "market": "us_equity",
    "prev_close": 1434.43,
@@ -354,7 +354,7 @@
   },
   "avgo": {
    "change_pct": 2.424,
-   "fetched_at": "2026-12-22T14:02:00+08:00",
+   "fetched_at": "2026-12-22T14:12:00+08:00",
    "group": "us_equity",
    "market": "us_equity",
    "prev_close": 390.33,
@@ -388,7 +388,7 @@
   },
   "ceg": {
    "change_pct": 2.58,
-   "fetched_at": "2026-12-22T14:02:00+08:00",
+   "fetched_at": "2026-12-22T14:12:00+08:00",
    "group": "us_equity",
    "market": "us_equity",
    "prev_close": 273.67,
@@ -399,7 +399,7 @@
   },
   "coin": {
    "change_pct": 3.374,
-   "fetched_at": "2026-12-22T14:02:00+08:00",
+   "fetched_at": "2026-12-22T14:12:00+08:00",
    "group": "us_equity",
    "market": "us_equity",
    "prev_close": 93.67,
@@ -410,7 +410,7 @@
   },
   "crcl": {
    "change_pct": 1.316,
-   "fetched_at": "2026-12-22T14:02:00+08:00",
+   "fetched_at": "2026-12-22T14:12:00+08:00",
    "group": "us_equity",
    "market": "us_equity",
    "prev_close": 45.58,
@@ -433,7 +433,7 @@
   },
   "gev": {
    "change_pct": 0.552,
-   "fetched_at": "2026-12-22T14:02:00+08:00",
+   "fetched_at": "2026-12-22T14:12:00+08:00",
    "group": "us_equity",
    "market": "us_equity",
    "prev_close": 817.66,
@@ -455,7 +455,7 @@
   },
   "googl": {
    "change_pct": 2.715,
-   "fetched_at": "2026-12-22T14:02:00+08:00",
+   "fetched_at": "2026-12-22T14:12:00+08:00",
    "group": "us_equity",
    "market": "us_equity",
    "prev_close": 282.49,
@@ -466,7 +466,7 @@
   },
   "hood": {
    "change_pct": 2.611,
-   "fetched_at": "2026-12-22T14:02:00+08:00",
+   "fetched_at": "2026-12-22T14:12:00+08:00",
    "group": "us_equity",
    "market": "us_equity",
    "prev_close": 73.14,
@@ -477,7 +477,7 @@
   },
   "ibit": {
    "change_pct": -2.13,
-   "fetched_at": "2026-12-22T14:02:00+08:00",
+   "fetched_at": "2026-12-22T14:12:00+08:00",
    "group": "us_equity",
    "market": "us_equity",
    "prev_close": 25.82,
@@ -488,7 +488,7 @@
   },
   "lrcx": {
    "change_pct": -3.068,
-   "fetched_at": "2026-12-22T14:02:00+08:00",
+   "fetched_at": "2026-12-22T14:12:00+08:00",
    "group": "us_equity",
    "market": "us_equity",
    "prev_close": 197.18,
@@ -499,7 +499,7 @@
   },
   "mara": {
    "change_pct": -9.325,
-   "fetched_at": "2026-12-22T14:02:00+08:00",
+   "fetched_at": "2026-12-22T14:12:00+08:00",
    "group": "us_equity",
    "market": "us_equity",
    "prev_close": 5.04,
@@ -510,7 +510,7 @@
   },
   "meta": {
    "change_pct": 1.408,
-   "fetched_at": "2026-12-22T14:02:00+08:00",
+   "fetched_at": "2026-12-22T14:12:00+08:00",
    "group": "us_equity",
    "market": "us_equity",
    "prev_close": 712.46,
@@ -521,7 +521,7 @@
   },
   "mrvl": {
    "change_pct": -0.171,
-   "fetched_at": "2026-12-22T14:02:00+08:00",
+   "fetched_at": "2026-12-22T14:12:00+08:00",
    "group": "us_equity",
    "market": "us_equity",
    "prev_close": 175.2,
@@ -532,7 +532,7 @@
   },
   "msft": {
    "change_pct": 1.462,
-   "fetched_at": "2026-12-22T14:02:00+08:00",
+   "fetched_at": "2026-12-22T14:12:00+08:00",
    "group": "us_equity",
    "market": "us_equity",
    "prev_close": 452.15,
@@ -543,7 +543,7 @@
   },
   "mstr": {
    "change_pct": -1.978,
-   "fetched_at": "2026-12-22T14:02:00+08:00",
+   "fetched_at": "2026-12-22T14:12:00+08:00",
    "group": "us_equity",
    "market": "us_equity",
    "prev_close": 59.15,
@@ -554,7 +554,7 @@
   },
   "mu": {
    "change_pct": -0.79,
-   "fetched_at": "2026-12-22T14:02:00+08:00",
+   "fetched_at": "2026-12-22T14:12:00+08:00",
    "group": "us_equity",
    "market": "us_equity",
    "prev_close": 806.37,
@@ -565,7 +565,7 @@
   },
   "nflx": {
    "change_pct": 2.503,
-   "fetched_at": "2026-12-22T14:02:00+08:00",
+   "fetched_at": "2026-12-22T14:12:00+08:00",
    "group": "us_equity",
    "market": "us_equity",
    "prev_close": 61.53,
@@ -576,7 +576,7 @@
   },
   "nvda": {
    "change_pct": 0.156,
-   "fetched_at": "2026-12-22T14:02:00+08:00",
+   "fetched_at": "2026-12-22T14:12:00+08:00",
    "group": "us_equity",
    "market": "us_equity",
    "prev_close": 141.22,
@@ -587,7 +587,7 @@
   },
   "orcl": {
    "change_pct": 0.432,
-   "fetched_at": "2026-12-22T14:02:00+08:00",
+   "fetched_at": "2026-12-22T14:12:00+08:00",
    "group": "us_equity",
    "market": "us_equity",
    "prev_close": 120.46,
@@ -598,7 +598,7 @@
   },
   "pltr": {
    "change_pct": 1.361,
-   "fetched_at": "2026-12-22T14:02:00+08:00",
+   "fetched_at": "2026-12-22T14:12:00+08:00",
    "group": "us_equity",
    "market": "us_equity",
    "prev_close": 204.26,
@@ -609,7 +609,7 @@
   },
   "riot": {
    "change_pct": -4.568,
-   "fetched_at": "2026-12-22T14:02:00+08:00",
+   "fetched_at": "2026-12-22T14:12:00+08:00",
    "group": "us_equity",
    "market": "us_equity",
    "prev_close": 18.39,
@@ -631,7 +631,7 @@
   },
   "sndk": {
    "change_pct": -0.509,
-   "fetched_at": "2026-12-22T14:02:00+08:00",
+   "fetched_at": "2026-12-22T14:12:00+08:00",
    "group": "us_equity",
    "market": "us_equity",
    "prev_close": 92.32,
@@ -642,7 +642,7 @@
   },
   "stx": {
    "change_pct": -0.308,
-   "fetched_at": "2026-12-22T14:02:00+08:00",
+   "fetched_at": "2026-12-22T14:12:00+08:00",
    "group": "us_equity",
    "market": "us_equity",
    "prev_close": 613.57,
@@ -653,7 +653,7 @@
   },
   "tlt": {
    "change_pct": -0.448,
-   "fetched_at": "2026-12-22T14:02:00+08:00",
+   "fetched_at": "2026-12-22T14:12:00+08:00",
    "group": "us_equity",
    "market": "us_equity",
    "prev_close": 80.34,
@@ -664,7 +664,7 @@
   },
   "tsla": {
    "change_pct": -0.455,
-   "fetched_at": "2026-12-22T14:02:00+08:00",
+   "fetched_at": "2026-12-22T14:12:00+08:00",
    "group": "us_equity",
    "market": "us_equity",
    "prev_close": 393.33,
@@ -675,7 +675,7 @@
   },
   "tsm": {
    "change_pct": 0.839,
-   "fetched_at": "2026-12-22T14:02:00+08:00",
+   "fetched_at": "2026-12-22T14:12:00+08:00",
    "group": "us_equity",
    "market": "us_equity",
    "prev_close": 355.06,
@@ -697,7 +697,7 @@
   },
   "vrt": {
    "change_pct": 1.705,
-   "fetched_at": "2026-12-22T14:02:00+08:00",
+   "fetched_at": "2026-12-22T14:12:00+08:00",
    "group": "us_equity",
    "market": "us_equity",
    "prev_close": 191.81,
@@ -708,7 +708,7 @@
   },
   "vst": {
    "change_pct": 6.464,
-   "fetched_at": "2026-12-22T14:02:00+08:00",
+   "fetched_at": "2026-12-22T14:12:00+08:00",
    "group": "us_equity",
    "market": "us_equity",
    "prev_close": 139.86,
@@ -719,7 +719,7 @@
   },
   "wdc": {
    "change_pct": 0.37,
-   "fetched_at": "2026-12-22T14:02:00+08:00",
+   "fetched_at": "2026-12-22T14:12:00+08:00",
    "group": "us_equity",
    "market": "us_equity",
    "prev_close": 365.1,
