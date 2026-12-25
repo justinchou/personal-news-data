@@ -1,10 +1,10 @@
 {
  "cycle": {
-  "ran_at": "2026-12-25T18:17:00+08:00",
+  "ran_at": "2026-12-25T18:27:00+08:00",
   "role": "collector",
-  "summary": "us_equity=closed hk_equity=closed cn_equity=closed futures_fx=fetched/1077ms crypto=fetched/265ms"
+  "summary": "us_equity=closed hk_equity=closed cn_equity=closed futures_fx=not_due crypto=fetched/157ms"
  },
- "generated_at": "2026-12-25T18:17:00+08:00",
+ "generated_at": "2026-12-25T18:27:00+08:00",
  "groups": {
   "cn_equity": {
    "calendar_valid": true,
@@ -26,8 +26,8 @@
   },
   "crypto": {
    "calendar_valid": true,
-   "duration_ms": 265,
-   "fetched_at": "2026-12-25T18:17:00+08:00",
+   "duration_ms": 157,
+   "fetched_at": "2026-12-25T18:27:00+08:00",
    "health": "ok",
    "http_attempts": 4,
    "http_wait_s": 0.0,
@@ -39,7 +39,7 @@
    "open": true,
    "quote_time_origin": "exchange",
    "source": "coinbase",
-   "source_lag_s": 3,
+   "source_lag_s": 2,
    "status": "fetched"
   },
   "futures_fx": {
@@ -58,7 +58,7 @@
    "quote_time_origin": "source",
    "source": "tencent",
    "source_lag_s": 55923,
-   "status": "fetched"
+   "status": "not_due"
   },
   "hk_equity": {
    "calendar_valid": true,
@@ -376,13 +376,13 @@
   },
   "btc": {
    "change_basis": "24h",
-   "change_pct": 4.525,
-   "fetched_at": "2026-12-25T18:17:00+08:00",
+   "change_pct": 4.724,
+   "fetched_at": "2026-12-25T18:27:00+08:00",
    "group": "crypto",
    "market": "crypto",
    "prev_close": 48182.68,
-   "price": 50363.09,
-   "quote_time": "2026-12-25T18:16:59+08:00",
+   "price": 50458.87,
+   "quote_time": "2026-12-25T18:26:59+08:00",
    "source": "coinbase",
    "sym": "Bitcoin"
   },
@@ -421,13 +421,13 @@
   },
   "eth": {
    "change_basis": "24h",
-   "change_pct": 2.036,
-   "fetched_at": "2026-12-25T18:17:00+08:00",
+   "change_pct": 2.468,
+   "fetched_at": "2026-12-25T18:27:00+08:00",
    "group": "crypto",
    "market": "crypto",
    "prev_close": 1565.48,
-   "price": 1597.36,
-   "quote_time": "2026-12-25T18:16:57+08:00",
+   "price": 1604.12,
+   "quote_time": "2026-12-25T18:26:58+08:00",
    "source": "coinbase",
    "sym": "Ethereum"
   },
