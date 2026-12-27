@@ -1,10 +1,10 @@
 {
  "cycle": {
-  "ran_at": "2026-12-28T06:57:01+08:00",
+  "ran_at": "2026-12-28T07:02:00+08:00",
   "role": "collector",
-  "summary": "us_equity=closed hk_equity=closed cn_equity=closed futures_fx=closed crypto=fetched/237ms"
+  "summary": "us_equity=closed hk_equity=closed cn_equity=closed futures_fx=fetched/813ms crypto=not_due"
  },
- "generated_at": "2026-12-28T06:57:01+08:00",
+ "generated_at": "2026-12-28T07:02:00+08:00",
  "groups": {
   "cn_equity": {
    "calendar_valid": true,
@@ -40,25 +40,25 @@
    "quote_time_origin": "exchange",
    "source": "coinbase",
    "source_lag_s": 2,
-   "status": "fetched"
+   "status": "not_due"
   },
   "futures_fx": {
    "calendar_valid": false,
-   "duration_ms": 1996,
-   "fetched_at": "2026-12-26T06:32:01+08:00",
-   "health": "closed",
+   "duration_ms": 813,
+   "fetched_at": "2026-12-28T07:02:00+08:00",
+   "health": "ok",
    "http_attempts": 1,
    "http_wait_s": 0.0,
    "market": "cme_globex",
    "missing": [],
    "name": "COMEX 黄金 / NYMEX 原油期货（CME Globex）",
-   "next_close_bj": null,
-   "next_open_bj": "2026-12-28 07:00",
-   "open": false,
+   "next_close_bj": "2026-12-29 06:00",
+   "next_open_bj": null,
+   "open": true,
    "quote_time_origin": "source",
    "source": "tencent",
-   "source_lag_s": 100024,
-   "status": "closed"
+   "source_lag_s": 187022,
+   "status": "fetched"
   },
   "hk_equity": {
    "calendar_valid": true,
@@ -364,13 +364,13 @@
    "sym": "AVGO"
   },
   "brent": {
-   "change_pct": -0.611,
-   "fetched_at": "2026-12-26T06:32:01+08:00",
+   "change_pct": -0.227,
+   "fetched_at": "2026-12-28T07:02:00+08:00",
    "group": "futures_fx",
    "market": "cme_globex",
-   "prev_close": 88.45,
-   "price": 87.91,
-   "quote_time": "2026-12-25T03:00:00+08:00",
+   "prev_close": 88.22,
+   "price": 88.02,
+   "quote_time": "2026-12-28T07:00:58+08:00",
    "source": "tencent",
    "sym": "Brent Crude Oil"
   },
@@ -443,13 +443,13 @@
    "sym": "GEV"
   },
   "gold_usd": {
-   "change_pct": 0.974,
-   "fetched_at": "2026-12-26T06:32:01+08:00",
+   "change_pct": 0.072,
+   "fetched_at": "2026-12-28T07:02:00+08:00",
    "group": "futures_fx",
    "market": "cme_globex",
-   "prev_close": 3618.6,
-   "price": 3653.85,
-   "quote_time": "2026-12-25T02:44:57+08:00",
+   "prev_close": 3646.7,
+   "price": 3649.31,
+   "quote_time": "2026-12-28T07:01:04+08:00",
    "source": "tencent",
    "sym": "Gold (USD/oz)"
   },
@@ -619,13 +619,13 @@
    "sym": "RIOT"
   },
   "silver_usd": {
-   "change_pct": 2.44,
-   "fetched_at": "2026-12-26T06:32:01+08:00",
+   "change_pct": 0.14,
+   "fetched_at": "2026-12-28T07:02:00+08:00",
    "group": "futures_fx",
    "market": "cme_globex",
-   "prev_close": 41.81,
-   "price": 42.83,
-   "quote_time": "2026-12-25T02:44:59+08:00",
+   "prev_close": 42.75,
+   "price": 42.81,
+   "quote_time": "2026-12-28T07:01:04+08:00",
    "source": "tencent",
    "sym": "Silver (USD/oz)"
   },
@@ -686,7 +686,7 @@
   },
   "usdcny": {
    "change_pct": 0.034,
-   "fetched_at": "2026-12-26T06:32:01+08:00",
+   "fetched_at": "2026-12-28T07:02:00+08:00",
    "group": "futures_fx",
    "market": "cme_globex",
    "prev_close": 6.6785,
@@ -729,13 +729,13 @@
    "sym": "WDC"
   },
   "wti": {
-   "change_pct": -0.849,
-   "fetched_at": "2026-12-26T06:32:01+08:00",
+   "change_pct": -0.21,
+   "fetched_at": "2026-12-28T07:02:00+08:00",
    "group": "futures_fx",
    "market": "cme_globex",
-   "prev_close": 81.29,
-   "price": 80.6,
-   "quote_time": "2026-12-25T02:44:59+08:00",
+   "prev_close": 80.93,
+   "price": 80.76,
+   "quote_time": "2026-12-28T07:01:03+08:00",
    "source": "tencent",
    "sym": "WTI Crude Oil"
   }
