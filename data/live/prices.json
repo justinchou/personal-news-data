@@ -1,10 +1,10 @@
 {
  "cycle": {
-  "ran_at": "2027-01-01T14:32:00+08:00",
+  "ran_at": "2027-01-01T14:37:01+08:00",
   "role": "collector",
-  "summary": "us_equity=closed hk_equity=unchanged/848ms cn_equity=unchanged/658ms futures_fx=unchanged/659ms crypto=not_due"
+  "summary": "us_equity=closed hk_equity=not_due cn_equity=not_due futures_fx=not_due crypto=fetched/309ms"
  },
- "generated_at": "2027-01-01T14:32:00+08:00",
+ "generated_at": "2027-01-01T14:37:01+08:00",
  "groups": {
   "cn_equity": {
    "calendar_valid": false,
@@ -22,12 +22,12 @@
    "quote_time_origin": "source",
    "source": "tencent",
    "source_lag_s": 80250,
-   "status": "unchanged"
+   "status": "not_due"
   },
   "crypto": {
    "calendar_valid": true,
-   "duration_ms": 194,
-   "fetched_at": "2027-01-01T14:27:00+08:00",
+   "duration_ms": 309,
+   "fetched_at": "2027-01-01T14:37:01+08:00",
    "health": "ok",
    "http_attempts": 4,
    "http_wait_s": 0.0,
@@ -39,8 +39,8 @@
    "open": true,
    "quote_time_origin": "exchange",
    "source": "coinbase",
-   "source_lag_s": 5,
-   "status": "not_due"
+   "source_lag_s": 2,
+   "status": "fetched"
   },
   "futures_fx": {
    "calendar_valid": false,
@@ -58,7 +58,7 @@
    "quote_time_origin": "source",
    "source": "tencent",
    "source_lag_s": 41223,
-   "status": "unchanged"
+   "status": "not_due"
   },
   "hk_equity": {
    "calendar_valid": false,
@@ -76,7 +76,7 @@
    "quote_time_origin": "source",
    "source": "tencent",
    "source_lag_s": 95521,
-   "status": "unchanged"
+   "status": "not_due"
   },
   "us_equity": {
    "calendar_valid": true,
@@ -376,13 +376,13 @@
   },
   "btc": {
    "change_basis": "24h",
-   "change_pct": -3.262,
-   "fetched_at": "2027-01-01T14:27:00+08:00",
+   "change_pct": -3.113,
+   "fetched_at": "2027-01-01T14:37:01+08:00",
    "group": "crypto",
    "market": "crypto",
    "prev_close": 50912.99,
-   "price": 49252.38,
-   "quote_time": "2027-01-01T14:27:00+08:00",
+   "price": 49328.04,
+   "quote_time": "2027-01-01T14:36:59+08:00",
    "source": "coinbase",
    "sym": "Bitcoin"
   },
@@ -421,13 +421,13 @@
   },
   "eth": {
    "change_basis": "24h",
-   "change_pct": -2.527,
-   "fetched_at": "2027-01-01T14:27:00+08:00",
+   "change_pct": -2.393,
+   "fetched_at": "2027-01-01T14:37:01+08:00",
    "group": "crypto",
    "market": "crypto",
    "prev_close": 1640.68,
-   "price": 1599.22,
-   "quote_time": "2027-01-01T14:26:55+08:00",
+   "price": 1601.42,
+   "quote_time": "2027-01-01T14:36:59+08:00",
    "source": "coinbase",
    "sym": "Ethereum"
   },
